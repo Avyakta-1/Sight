@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Sight
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: What would you like to improve or accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe how this feature should work.
+    validations:
+      required: true

@@ -109,7 +109,7 @@ import Foundation
 
 class UpdateManager {
     static let shared = UpdateManager()
-    private let updateURL = URL(string: "https://api.github.com/repos/Kumar-Gaurav-1/Sight/releases/latest")!
+    private let updateURL = URL(string: "https://api.github.com/repos/Avyakta-1/Sight/releases/latest")!
     
     func checkForUpdates() async throws -> UpdateInfo? {
         let (data, _) = try await URLSession.shared.data(from: updateURL)

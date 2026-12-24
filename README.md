@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Swift-5.9-FA7343.svg?style=flat&logo=swift&logoColor=white" alt="Swift 5.9">
   <img src="https://img.shields.io/badge/SwiftUI-blue.svg?style=flat&logo=swift&logoColor=white" alt="SwiftUI">
   <img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat" alt="MIT License">
+  <a href="https://github.com/Avyakta-1/Sight/actions"><img src="https://img.shields.io/github/actions/workflow/status/Avyakta-1/Sight/ci.yml?branch=main&style=flat&label=CI" alt="CI"></a>
 </p>
 
 <p align="center">
@@ -37,7 +38,7 @@ Built natively with SwiftUI and designed to feel right at home on macOS.
 
 ### Download
 
-Download the latest release from the [Releases](https://github.com/Kumar-Gaurav-1/Sight/releases) page.
+Download the latest release from the [Releases](https://github.com/Avyakta-1/Sight/releases) page.
 
 1. Open `Sight-Installer.dmg`
 2. Drag **Sight** to your Applications folder
@@ -46,7 +47,7 @@ Download the latest release from the [Releases](https://github.com/Kumar-Gaurav-
 ### Build from Source
 
 ```bash
-git clone https://github.com/Kumar-Gaurav-1/Sight.git
+git clone https://github.com/Avyakta-1/Sight.git
 cd Sight
 swift build -c release
 ```
